@@ -1,3 +1,42 @@
+
+ header {
+padding: 5px 150px 5px;
+ background-color: #C2C2FF
+}
+    
+  ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+   nav {
+        display: flex;
+        font-weight: bold;
+        justify-content: flex-end;
+        font-size: 24px;
+       color: #ffffff;
+       text-decoration: none;
+    }
+
+    nav a {
+        color: #ffffff;
+        text-decoration: none;
+    }
+
+    nav ul li {
+         padding: 5px 25px 25px 5px;
+        list-style-type: none;
+        display: inline-block;
+    }
+
+
+
+
+
+
+
+
 .office-hours .hours-row {
     display: flex;
     justify-content: space-between 20px;
@@ -5,3 +44,54 @@
     Gap: 10px;
     font-size: 19px;
     margin-bottom: 10px;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.flexcontainer {
+    display: flex;
+    align-items: stretch;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: white;
+    box-shadow: 0 5px 8px #DFDDDD;
+    margin: 10px 30px;
+}
+
+.flexitem {
+    flex: 1;
+    padding: 25px;
+}
+
+
+
+
+
+      footer { 
+background-color: #C2C2FF;
+color: #ffffff;
+padding: 20px 150px 20px;
+    }
