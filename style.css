@@ -2,12 +2,16 @@
 header {
 padding: 5px 150px 5px;
  background-color: #C2C2FF
+
+ 
 }
    
 
 html, body {
     margin: 0;
     padding: 0;
+    max-height: 1379px;
+
   
     background-color: #FAF1EE;
 }
@@ -168,18 +172,6 @@ color: #FFFFFF;
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
 .office-hours {
     margin-top: 20px;
     margin-bottom: 20px;
@@ -211,7 +203,8 @@ label {
     display: block;
     font-size: 16px;
     font-weight: bold;
-    margin-bottom: 8px;
+    margin-bottom: 10px;
+    margin-top: 10px;
     color: #000000;
 }
 
@@ -248,7 +241,234 @@ textarea::placeholder {
 
 
 
+.form-group {
+    display: block;
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
 
+
+
+.ig-logo {
+    background-color: #f7c5df;
+    margin-left: 920px;
+    margin-bottom: 15px;
+    margin-top: -135px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ig-logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+
+
+
+
+
+
+.image-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 20px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 20px;
+}
+
+.item {
+    width: 100%;
+    margin: 0;
+}
+
+.item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 10px;
+}
+
+.item p {
+    background-color: pink;
+    border: 2px solid black;
+    padding: 15px;
+    text-align: center;
+    margin-top: 15px;
+    height: 25px;
+    margin-left: 95px;
+    margin-right: 95px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+img.AmongUs {
+    width: 300px;
+    height: auto;
+    display: block;
+
+
+}
+
+
+
+img.Doctor {
+    width: 300px;
+    height: auto;
+    display: block;
+   
+}
+
+
+img.Redhead {
+    width: 300px;
+    height: auto;
+    display: block;
+}
+
+
+
+
+img.Number11 {
+    width: 300px;
+    height: auto;
+    display: block;
+   
+}
+
+img.Number10 {
+    width: 300px;
+    height: auto;
+    display: block;
+   
+   
+}
+
+
+
+img.Ball {
+    width: 300px;
+    height: auto;
+    display: block;
+ 
+}
+
+
+
+
+
+
+
+
+
+.Plague {
+margin-top: 55px;
+margin-bottom: 100px;
+height:auto;
+width: auto;
+margin-left: 50px;
+ display: flex;
+flex-direction: row;
+align-items: flex-start;
+gap: 30px;
+
+
+
+
+}
+
+.item-info {
+   color:#000000;
+   text-align: left;
+    flex-direction: column;
+    display: flex;
+    flex: 1;
+    min-width: 0;
+
+}
+
+
+
+
+.Plague p {
+    color: #000000;
+    font-size: 25px;
+    text-align: left;
+    margin: 15px;
+    line-height: 30px;
+   
+  
+   
+}
+
+
+
+.Plague h3 {
+    color: #000000;
+    font-size: 30px;
+   text-align: left;
+   
+
+
+}
+
+
+.plague-image {
+    width: 500px;
+    max-width: 40%;
+    height: auto;
+}
+
+
+
+
+
+ .cbutton{
+background-color:#FECDE2;
+border-radius: 10px;
+color:#000000;
+padding: 10px 20px;
+text-align: center;
+text-decoration: none ;
+font-size: 23px;
+cursor: pointer;
+font-weight: bold;
+position: relative;
+width: 280px;
+border: 2px solid black;
+display: block;
+margin: 80px auto;
+white-space: nowrap;
+box-sizing: border-box;
+
+}
+
+.cbutton:hover {
+background-color: #8E3A65;
+color: #FFFFFF;
+}
+
+
+
+.yarn-logo {
+    width: 80px;
+  Margin-left: 650px;
+  margin-top: -110px;
+    background-color: #ffffff;
+    border-radius: 70%;
+
+}
 
 
 
@@ -273,38 +493,10 @@ textarea::placeholder {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
       footer { 
 background-color: #C2C2FF;
 color: #000000;
 padding: 20px 150px 20px;
+
+  
     }
