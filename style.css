@@ -470,7 +470,15 @@ color: #FFFFFF;
 
 }
 
-
+.cover-image {
+    width: 62%;
+    height: auto;
+    max-width: 100%;
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 8px #DFDDDD;
+}
 
 
 
